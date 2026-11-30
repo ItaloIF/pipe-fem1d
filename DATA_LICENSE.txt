@@ -1,6 +1,7 @@
-Code is licensed under MIT. Bundled example data and calibration coefficients
-are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0):
+Code is licensed under MIT. Bundled example data are licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
-Credit the authors, cite the companion article and data archive once published,
-and indicate changes. Third-party source datasets retain their own terms.
+Credit the authors, cite the companion article when published and the numerical
+training dataset (https://doi.org/10.5281/zenodo.24673559), and indicate changes.
+Third-party source datasets retain their own terms.
 No NIED waveform files or private observed network/damage datasets are included.

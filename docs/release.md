@@ -8,10 +8,14 @@ this corrects an existing runner-test mismatch without changing case physics.
 
 Excluded: local database/waveform adapters, real waveform files, utility GIS
 converters and inventories, historic output trees, environment directories, and
-Git history. The code repository is a methods/example release. The companion Zenodo
-archive now contains the complete numerical learning dataset for retraining;
-private field observations and historical solver histories remain outside it.
+Git history. The code repository is a methods/example release. The companion
+[Zenodo archive](https://doi.org/10.5281/zenodo.24673559) contains the complete
+numerical learning dataset for retraining, including all inferred no-damage
+cases. The deposit is training data only: private field observations, saved
+models, calibration artifacts, simulation examples, and historical solver
+histories remain outside it.
 
 The author-only release-notes directory outside this repository records source
-hashes and the complete extraction audit. Public example data have SHA-256
-checksums in the companion Zenodo package.
+hashes and the complete extraction audit. This repository's source and bundled
+example checksums are listed in `SOURCE_SHA256SUMS.txt`; the Zenodo package has
+its own checksums for the training dataset and accompanying documentation.

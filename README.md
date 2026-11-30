@@ -79,11 +79,20 @@ See [the numerical model](docs/model.md) and [the dataset workflow](docs/dataset
 
 ## Data, citation, and license
 
-Example inputs and reference outputs are also prepared for Zenodo:
-**DOI placeholder: `10.5281/zenodo.XXXXXXX`**. The archive includes all 33,996,000 learning pairs (including inferred zeros),
-the 1,323,000 detailed FEM outcome labels, and synthetic response examples.
-Historical per-step response histories and detailed CSV summaries are not bundled. Measured waveform preprocessing
-and the original local `tkcore` database adapter are outside this minimal release.
+The complete numerical machine-learning dataset is archived on Zenodo:
+**[10.5281/zenodo.24673559](https://doi.org/10.5281/zenodo.24673559)**.
+It contains all 33,996,000 motion–pipeline pairs, including 32,673,000 inferred
+no-damage cases, together with input features, labels, catalogues, and the
+original training/validation/test assignments. Excluding 20,247 numerical
+failures with null strict labels leaves 33,975,753 eligible learning pairs.
+
+The training-only archive supports classifier retraining without rerunning FEM.
+It does not include pretrained models, calibration artifacts, synthetic simulation
+examples, raw waveforms, or private field observations. The synthetic simulation
+inputs are bundled in this repository under `examples/synthetic/`.
+Historical per-step response histories and detailed CSV summaries are not bundled.
+Measured waveform preprocessing and the original local `tkcore` database adapter
+are outside this minimal code release.
 Obtain original K-NET/KiK-net records from [NIED](https://www.kyoshin.bosai.go.jp/)
 and cite [NIED K-NET, KiK-net](https://doi.org/10.17598/NIED.0004).
 

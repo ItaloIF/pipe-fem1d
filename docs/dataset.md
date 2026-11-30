@@ -45,6 +45,26 @@ pair-grid validator.
 
 Splits are by rotated motion instance, not by earthquake or original record;
 related records/orientations can occur across splits. Preserved splits must not
-be described as earthquake-disjoint generalization tests. The small Zenodo
-subset includes full cross-products for its selected motions and pipes and can
-be used directly for training without rebuilding the full dataset.
+be described as earthquake-disjoint generalization tests.
+
+## Download the complete training dataset
+
+The complete numerical learning dataset is available at
+[Zenodo DOI 10.5281/zenodo.24673559](https://doi.org/10.5281/zenodo.24673559).
+It contains all 33,996,000 motion–pipeline pairs, including every inferred
+no-damage case, with the original features, labels, catalogues, and split
+assignments. It is not a sampled subset.
+
+After downloading `pipe-ml-training-data-v0.1.0.zip`, run these commands from
+the installed companion `pipe-damage-ml` repository:
+
+```bash
+pipe-ml prepare-data --archive /path/to/pipe-ml-training-data-v0.1.0.zip
+pipe-ml train --config configs/paper/LGB-3.yaml --name lgb3-full
+```
+
+The importer validates the archive and installs it at `data/ml_dataset_v2`,
+matching the paper configurations. All simulated and inferred labels are in
+the training shards; the separate `fem_outcomes.parquet` table produced by the
+builder is unnecessary for retraining and is omitted from the training-only
+deposit. Private observations needed for field calibration are not included.
