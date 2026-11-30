@@ -101,10 +101,6 @@ from [the corresponding author](mailto:24wd6301@student.gs.chiba-u.jp), subject
 to availability and data-owner permission. No private network geometries or
 observed damage locations are included.
 
-Code: [MIT](LICENSE). Example data: [CC BY 4.0](DATA_LICENSE.txt).
-`CITATION.cff` is a draft using the account handle; update all author metadata and
-the article/release DOI before publication. See [release notes](docs/release.md).
-
 For the direct dependency versions used in local validation, see
 `requirements-tested.txt`. Install with `pip install -c requirements-tested.txt -e ".[dev]"`
 when matching that Python 3.12/Linux environment. The normal install above resolves
