@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Draft citation: replace author details and add the release DOI before publication."
+title: "pipe-fem1d"
+version: 0.1.0
+authors:
+  - name: "italoif"
+type: software
+repository-code: "https://github.com/italoif/pipe-fem1d"
+abstract: "Companion code for earthquake damage prediction in screw-jointed steel gas pipelines."
+license: MIT

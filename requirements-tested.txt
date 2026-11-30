@@ -1,0 +1,7 @@
+# Direct dependency versions used for release validation on Python 3.12 / Linux.
+numpy==2.5.1
+matplotlib==3.11.1
+openseespy==3.8.0.0
+tqdm==4.69.0
+pyarrow==23.0.1
+pytest==9.1.1

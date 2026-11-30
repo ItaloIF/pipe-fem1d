@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "pipe-fem1d"
+version = "0.1.0"
+description = "One-dimensional axial seismic simulation of mixed-material buried pipelines"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "matplotlib>=3.8,<4", "openseespy>=3.7,<4", "tqdm>=4.66,<5", "pyarrow>=18,<24"]
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["source*", "tools*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
